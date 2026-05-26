@@ -1,0 +1,30 @@
+2026-05-26T21:21:26.245+07:00  INFO 19696 --- [Session10_BTTH01] [main] r.s.Session10Btth01Application           : Starting Session10Btth01Application using Java 17.0.19 with PID 19696 (D:\PTIT_CNTT5_IT211\ss10\Session10_BTTH01\build\classes\java\main started by Admin in D:\PTIT_CNTT5_IT211\ss10\Session10_BTTH01)
+2026-05-26T21:21:26.250+07:00  INFO 19696 --- [Session10_BTTH01] [main] r.s.Session10Btth01Application           : No active profile set, falling back to 1 default profile: "default"
+2026-05-26T21:21:27.599+07:00  INFO 19696 --- [Session10_BTTH01] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-26T21:21:27.599+07:00  INFO 19696 --- [Session10_BTTH01] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-26T21:21:28.746+07:00  INFO 19696 --- [Session10_BTTH01] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-26T21:21:29.354+07:00  INFO 19696 --- [Session10_BTTH01] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@35becbd4
+2026-05-26T21:21:29.359+07:00  INFO 19696 --- [Session10_BTTH01] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-26T21:21:29.452+07:00  WARN 19696 --- [Session10_BTTH01] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-26T21:21:30.138+07:00  WARN 19696 --- [Session10_BTTH01] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26T21:21:30.551+07:00  INFO 19696 --- [Session10_BTTH01] [main] r.s.Session10Btth01Application           : Started Session10Btth01Application in 4.859 seconds (process running for 5.651)
+2026-05-26T21:25:37.334+07:00  INFO 19696 --- [Session10_BTTH01] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-26T21:25:37.340+07:00  INFO 19696 --- [Session10_BTTH01] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-26T21:44:08.928+07:00  INFO 22144 --- [Session10_BTTH01] [main] r.s.Session10Btth01Application           : Starting Session10Btth01Application using Java 17.0.19 with PID 22144 (D:\PTIT_CNTT5_IT211\ss10\Session10_BTTH01\build\classes\java\main started by Admin in D:\PTIT_CNTT5_IT211\ss10\Session10_BTTH01)
+2026-05-26T21:44:08.934+07:00  INFO 22144 --- [Session10_BTTH01] [main] r.s.Session10Btth01Application           : No active profile set, falling back to 1 default profile: "default"
+2026-05-26T21:44:10.094+07:00  INFO 22144 --- [Session10_BTTH01] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-26T21:44:10.095+07:00  INFO 22144 --- [Session10_BTTH01] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-26T21:44:10.900+07:00  INFO 22144 --- [Session10_BTTH01] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-26T21:44:11.206+07:00  INFO 22144 --- [Session10_BTTH01] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@50f3ba6a
+2026-05-26T21:44:11.208+07:00  INFO 22144 --- [Session10_BTTH01] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-26T21:44:11.262+07:00  WARN 22144 --- [Session10_BTTH01] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-26T21:44:11.872+07:00  WARN 22144 --- [Session10_BTTH01] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26T21:44:12.215+07:00  INFO 22144 --- [Session10_BTTH01] [main] r.s.Session10Btth01Application           : Started Session10Btth01Application in 3.877 seconds (process running for 4.753)
+2026-05-26T21:44:36.049+07:00  INFO 22144 --- [Session10_BTTH01] [http-nio-8080-exec-4] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-26T21:44:36.412+07:00  INFO 22144 --- [Session10_BTTH01] [http-nio-8080-exec-4] r.session10_btth01.service.CartService   : Nhận request thêm sản phẩm vào giỏ: userId=U01, productId=P123, quantity=2
+2026-05-26T21:44:36.416+07:00  INFO 22144 --- [Session10_BTTH01] [http-nio-8080-exec-4] r.session10_btth01.service.CartService   : Thêm sản phẩm mới vào giỏ thành công: CartItem(id=1, userId=U01, productId=P123, quantity=2)
+2026-05-26T21:45:15.158+07:00  WARN 22144 --- [Session10_BTTH01] [http-nio-8080-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+2026-05-26T21:45:18.740+07:00  INFO 22144 --- [Session10_BTTH01] [http-nio-8080-exec-2] r.s.controller.CartController            : Request lấy giỏ hàng userId=U01
+2026-05-26T21:45:18.740+07:00  INFO 22144 --- [Session10_BTTH01] [http-nio-8080-exec-2] r.session10_btth01.service.CartService   : Lấy giỏ hàng của userId=U01
+2026-05-26T21:45:25.536+07:00  INFO 22144 --- [Session10_BTTH01] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-26T21:45:25.542+07:00  INFO 22144 --- [Session10_BTTH01] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
